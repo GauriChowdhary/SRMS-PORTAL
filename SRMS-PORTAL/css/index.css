@@ -1,0 +1,1047 @@
+*{
+        font-family: "Assistant", serif;
+        font-optical-sizing: auto;
+        /* font-weight: weight; */
+        font-style: normal;
+}
+.lefthead{
+    font-size: 18px;
+    font-weight: 600;
+}
+.righthead{
+    font-size: 18px;
+    font-weight: 600;
+}
+.background{
+    object-fit: cover;
+    display: block;
+}
+
+.log{
+    background-image: url(frontimg.webp);
+   
+    
+    
+}
+.main{
+    box-shadow: 5px 5px 20px black;
+}
+.dbody{
+    background-color:rgb(14,36,54);
+    
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+}
+.pop{
+    padding-top: 10px;
+    position:fixed;
+   
+   z-index: 10;
+    /* background-color: pink; */
+}
+ .lazy{
+    position: fixed;
+    top: 20px;
+    
+    /* top: 0;
+    z-index: 100; */ 
+   
+    /* top: 30px; */
+    /* bottom: 40px; */
+   
+} 
+
+.ooo{
+    font-size: 19px;
+}
+.heading2{
+    margin-left: 300px;
+}
+.ctext{
+    margin-left: 400px;
+
+}
+.cform{
+    background-color: rgb(208,201,206);
+    /* background-color: black; */
+    
+    
+}
+
+.cinput{
+    margin-left: 570px;
+    background-color: rgb(164,149,131);
+     margin-top: 120px !important; 
+
+   
+}
+.cinput2{
+    margin-left: 500px;
+    background-color: rgb(164,149,131);
+
+}
+.clock{
+    margin-left: 500px;
+    background-color: rgb(164,149,131);
+}
+.cfont{
+    font-size: 17px;
+    font-weight: 600;
+}
+i{
+    font-style: italic;
+    font-size: 13px;
+}
+
+.tdata{
+     margin-left: 480px; 
+    width: 100% ;
+    margin-top: 120px !important;
+   
+
+    
+
+  } 
+  /* .tdata2{
+    margin-left: 380px !important; 
+    width: 100%;
+    margin-top: 120px !important;
+
+  }
+   */
+
+   .info{
+     margin-left: 300px; 
+    width: 100%;
+    margin-top: 120px !important;
+
+   }
+  
+  
+  .random{
+    font-size: 30px;
+  }
+
+
+   .side:hover{
+            /* background-color:rgb(34, 76, 114); */
+            background-color: rgba(44, 71, 96, 1);
+            /* background-color: rgba(14,36,54,0.7); */
+            /* background-color: rgba(14,36,54,0.5); */
+           
+            
+        }
+        .side2:hover{
+            background-color: rgba(44, 71, 96, 1);
+
+        }
+
+
+        .pan{
+        margin-left:20%;
+        margin-top: 150px;
+        
+
+    }
+
+    .cform2{
+        
+        
+         background-color: rgb(208,201,206);
+    }
+    .ii{
+        overflow-x: hidden;
+    }
+
+
+    
+  .studentwal{
+    background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),  url(../admin/images/wallpaper.png);
+    background-size: cover;
+    height: 900px;
+   
+  }
+  .logo{
+    position: absolute;
+    top: 0;
+    left: 50;
+  }
+  .print{
+     position: absolute;
+    top: 20px;
+    left: 100px;
+
+  }
+  .studentwal table{
+    
+    background: url(../admin/images/wallpaper.png) !important;
+    background-size: cover;
+    
+  }
+  .rh1 :hover{
+     box-shadow: 0 0 8px #ffffff, 0 0 15px #bbbbbb;
+
+  }
+  .rh2 :hover{
+    
+  
+  box-shadow: 0 0 8px #ffffff, 0 0 15px #bbbbbb;
+}
+ .rh3 :hover{
+    
+  
+  box-shadow: 0 0 8px #ffffff, 0 0 15px #bbbbbb;
+}
+  
+
+  @media print {
+    .print {
+      display: none !important;
+    }
+
+     .studentwal {
+        -webkit-print-color-adjust: exact; /* Chrome/Safari */
+        print-color-adjust: exact; /* Firefox */
+    }
+    
+
+}
+
+  @media (max-width: 320px){
+     .col-lg-3.dbody{
+   
+   
+    
+    position: fixed;
+    overflow-y: auto !important;
+   height: 100vh !important;
+    width: 35% !important;
+   
+  
+    z-index: 10; 
+    font-size: 14px;
+   
+
+}
+.cinput{
+
+     margin-left:120px;
+     flex: 0 0 60% !important;
+    max-width: 60% !important;
+    height: fit-content !important;
+}
+.tdata{
+    margin-left:100px;
+     flex: 0 0 68% !important;
+    max-width: 68% !important;
+    font-size: 15px;
+}
+.edit{
+    margin-left: 0px !important;
+    margin-top: 10px;
+   
+}
+.info{
+    margin-left: 106px; 
+     flex: 0 0 68% !important;
+    max-width: 68% !important;
+}
+.dhead{
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+   
+
+   }
+   .dhead2{
+    flex: 0 0 40% !important;
+    max-width: 40% !important;
+   
+
+   }
+    .log{
+    padding: 6px 4px !important;
+    font-size: 14px !important;
+    white-space: nowrap;
+    
+}
+.pan{
+        margin-left:34%;
+        margin-top: 120px;
+        flex: 0 0 63% !important;
+    max-width: 63% !important;
+    
+        
+
+    }
+.pan2{
+         margin-left:34%;
+        margin-top: 40px;
+        margin-bottom: 20px;
+
+    }
+    .pan h2{
+        font-size: 15px;
+        white-space: nowrap;
+    }
+    .box{
+        padding: 10px 3px;
+        margin-right: 10px !important;
+    }
+    .ctext{
+   margin-top: 20px !important;
+    margin-left: 115px;
+
+   
+}
+.ctext h3{
+    font-size: 17px !important;
+}
+.dbody{
+    font-size: 12px !important;
+}
+.sidebar-nav,
+  .sidebar-item {
+    margin-left: 0 !important;
+   
+  }
+  
+.menu a{
+    margin-bottom: 50px;
+    display: inline-block;
+        
+  width: 100%;                
+   
+}
+.righthead{
+    display: inline-block;
+    white-space: nowrap;
+    font-size: 13px;
+}
+.lefthead{
+    
+  
+    font-size: 13px;
+
+}
+.inner h2{
+    font-size: 20px !important;
+    white-space: nowrap;
+    margin-top: 20px !important;
+   
+}
+.main{
+    margin-top: 20px !important;
+    height: 330px !important;
+}
+ .studentwal h2, .studentwal h3, .studentwal h4{
+    font-size: 15px !important;
+    font-weight: bold;
+  }
+ 
+  .studentwal .col-lg-3{
+     flex: 0 0 30% !important;
+    max-width: 30% !important;
+
+
+  }
+  .studentwal img{
+    margin-top: 6px !important;
+    width: 80%;
+    height: 70px;
+  }
+  .studentwal .col-lg-6{
+    font-size: 13px ;
+  }
+  .studentwal table{
+
+    width: 100% !important;
+    font-size: 14px !important;
+   
+    
+  }
+  .studentwal .col-lg-12{
+    font-size: 13px !important;
+  }
+  .studentwal{
+    background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),  url(../admin/images/wallpaper.png);
+    background-size: cover;
+
+    height: 740px;
+   
+  }
+  .print{
+     position: absolute;
+    top: 220%;
+    left: 25%;
+   
+    padding: 5px 20px !important;
+
+  }
+  .home img{
+    height: 300px !important;
+  }
+   
+ 
+  }
+
+
+
+  
+
+  @media (min-width: 321px) and (max-width: 400px) {
+     .col-lg-3.dbody{
+   
+   
+    
+    position: fixed;
+    overflow-y: auto !important;
+   height: 100vh !important;
+    width: 37% !important;
+   
+  
+    z-index: 10; 
+    font-size: 14px;
+   
+
+}
+.cinput{
+
+     margin-left:145px;
+     flex: 0 0 60% !important;
+    max-width: 60% !important;
+    height: 480px !important;
+}
+.menu a{
+    margin-bottom: 50px;
+    display: inline-block;
+        
+  width: 100%;                
+   
+}
+.tdata{
+    margin-left:125px;
+     flex: 0 0 67% !important;
+    max-width: 67% !important;
+}
+.edit{
+    margin-left: 0px !important;
+    margin-top: 10px;
+    padding: 0px 10px;
+}
+.info{
+    margin-left: 125px; 
+     flex: 0 0 68% !important;
+    max-width: 68% !important;
+}
+.viewbtn{
+    display: inline-block;
+    
+    padding: 5px 25px !important;
+}
+.cform{
+     height:fit-content !important;
+     padding-bottom: 20px;
+
+}
+.pan{
+        margin-left:37%;
+        margin-top: 120px;
+        flex: 0 0 63% !important;
+    max-width: 63% !important;
+    
+        
+
+    }
+.pan2{
+         margin-left:37%;
+        margin-top: 40px;
+        margin-bottom: 20px;
+
+    }
+    .pan h2{
+        font-size: 15px;
+    }
+    .box{
+        padding: 10px 10px;
+    }
+    .dhead{
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+   
+
+   }
+   .dhead2{
+      flex: 0 0 30% !important;
+    max-width: 30% !important;
+
+   }
+   .dhead h5{
+      font-size: 18px;
+   }
+   .log{
+    padding: 6px 10px;
+    font-size: 14px;
+    white-space: nowrap;
+    
+}
+  .ctext{
+   margin-top: 20px !important;
+    margin-left: 140px;
+   
+}
+.ctext h3{
+
+     font-size: 20px;
+
+}
+.righthead{
+    display: inline-block;
+    white-space: nowrap;
+    font-size: 12px;
+}
+.lefthead{
+    
+  
+    font-size: 12px;
+
+}
+.home img{
+  height: 300px !important;
+}
+.inner h2{
+    font-size: 23px !important;
+    white-space: nowrap;
+    margin-top: 10px !important;
+}
+.main{
+    margin-top: 20px !important;
+    height: 330px !important;
+}
+.sidebar-nav,
+  .sidebar-item {
+    margin-left: 0 !important;
+   
+  }
+  .studentwal h2, .studentwal h3, .studentwal h4{
+    font-size: 16px !important;
+    font-weight: bold;
+
+  }
+   .studentwal img{
+    margin-top: 6px !important;
+    width: 86%;
+    height: 75px;
+  }
+   .studentwal .col-lg-6{
+    font-size: 13px ;
+  }
+  .studentwal table{
+
+    width: 100% !important;
+    font-size: 14px !important;
+   
+    
+  }
+  .studentwal .col-lg-12{
+    font-size: 13px !important;
+  }
+  .studentwal{
+    background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),  url(../admin/images/wallpaper.png);
+    background-size: cover;
+
+    height: 740px;
+   
+  }
+  .print{
+     position: absolute;
+    top: 220%;
+    left: 30%;
+   
+    padding: 5px 20px !important;
+
+  }
+ 
+
+
+
+
+  }
+
+
+  @media (min-width: 401px) and (max-width: 430px){
+
+    .col-lg-3.dbody{
+   
+   
+    
+    position: fixed;
+    overflow-y: auto !important;
+   height: 100vh !important;
+    width: 37% !important;
+   
+  
+    z-index: 10; 
+   
+
+}
+.cinput{
+
+     margin-left:165px;
+     flex: 0 0 60% !important;
+    max-width: 60% !important;
+}
+
+.tdata{
+    margin-left:150px;
+     flex: 0 0 64% !important;
+    max-width: 64% !important;
+}
+
+.cform{
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+.edit{
+    margin-left: 0px !important;
+    margin-top: 10px;
+}
+.info{
+    margin-left: 150px; 
+     flex: 0 0 64% !important;
+    max-width: 64% !important;
+}
+
+
+.menu a{
+    margin-bottom: 50px;
+    display: inline-block;
+         /* proper inline handling */
+  width: 100%;                /* container ke hisaab se stretch ho */
+  /* overflow: hidden;            */
+    
+   
+}
+
+.pan{
+        margin-left:35%;
+        margin-top: 120px;
+        flex: 0 0 64% !important;
+    max-width: 64% !important;
+    
+        
+
+    }
+     .pan2{
+         margin-left:35%;
+        margin-top: 40px;
+        margin-bottom: 20px;
+
+    }
+    .pan h2{
+        font-size: 17px;
+    }
+    .box{
+        padding: 10px 10px;
+    }
+   .dhead{
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+
+   }
+   .dhead2{
+      flex: 0 0 30% !important;
+    max-width: 30% !important;
+
+   }
+
+   .ctext{
+   margin-top: 20px !important;
+    margin-left: 160px;
+
+}
+.log{
+    padding: 5px 10px;
+}
+.sidebar-nav,
+  .sidebar-item {
+    margin-left: 0 !important;
+   
+  }
+
+  .studentwal h2, .studentwal h3, .studentwal h4{
+    font-size: 16px !important;
+    font-weight: bold;
+
+  }
+   .studentwal img{
+    margin-top: 6px !important;
+    width: 100%;
+    height: 75px;
+  }
+   .studentwal .col-lg-6{
+    font-size: 13px ;
+  }
+  .studentwal table{
+
+    width: 100% !important;
+    font-size: 14px !important;
+   
+    
+  }
+  .studentwal .col-lg-12{
+    font-size: 13px !important;
+  }
+  .studentwal{
+    background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),  url(../admin/images/wallpaper.png);
+    background-size: cover;
+
+    height: 740px;
+   
+  }
+  .print{
+     position: absolute;
+    top: 220%;
+    left: 35%;
+   
+    padding: 5px 20px !important;
+
+  }
+  .lefthead{
+    font-size: 13px ;
+  }
+  .righthead{
+     font-size: 13px ;
+  }
+  .home img{
+  height: 300px !important;
+}
+
+
+  
+
+}
+
+
+  
+
+  
+
+
+
+
+
+
+
+        @media (min-width: 431px) and (max-width: 768px){
+           
+
+            .col-lg-3.dbody{
+   
+   
+    
+    position: fixed;
+    overflow-y: auto !important;
+    height:100vh;
+    width: 30% !important;
+   
+  
+    z-index: 10; 
+   
+
+}
+
+
+ 
+
+ 
+   .cinput{
+    
+    margin-left: 270px;
+    flex: 0 0 60% !important;
+    max-width: 60% !important;
+   }
+
+   .pop{
+   padding-top: 10px !important;
+   top: 0px;
+    position:fixed;
+   
+   
+   
+    
+}
+.menu a{
+    margin-bottom: 50px;
+    display: inline-block;      /* proper inline handling */
+  width: 100%;                /* container ke hisaab se stretch ho */
+  /* overflow: hidden;            */
+    white-space: nowrap;
+   
+}
+.ctext{
+    margin-left: 280px;
+
+}
+.cform{
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.tdata{
+     margin-left: 200px; 
+}
+.pan{
+        margin-left:32%;
+        margin-top: 120px;
+        
+
+    }
+    .pan2{
+         margin-left:32%;
+        margin-top: 50px;
+        margin-bottom: 20px;
+
+    }
+    .pan h2{
+        font-size: 20px;
+    }
+
+     .print{
+     position: absolute;
+    top: 20px;
+    left: 70px;
+
+  }
+ .info{
+     margin-left: 200px; 
+    width: 100%;
+    margin-top: 120px !important;
+
+   }
+
+   .studentwal h2, .studentwal h3, .studentwal h4{
+    font-size: 20px !important;
+    font-weight: bold;
+
+  }
+   .studentwal img{
+    margin-top: 6px !important;
+    width: 100%;
+    height: 100px;
+  }
+   .studentwal .col-lg-6{
+    font-size: 15px ;
+  }
+  .studentwal table{
+
+    width: 100% !important;
+    font-size: 15px !important;
+   
+    
+  }
+  .studentwal .col-lg-12{
+    font-size: 15px !important;
+  }
+  .studentwal{
+    background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),  url(../admin/images/wallpaper.png);
+    background-size: cover;
+
+    height: 800px;
+   
+  }
+  .print{
+     position: absolute;
+    top: 240%;
+    left: 37%;
+   
+    padding: 5px 20px !important;
+
+  }
+
+}
+
+
+
+   
+
+        @media   (min-width: 769px) and (max-width: 1024px) {
+
+
+/* .overall{
+    overflow: hidden;
+     flex: 0 0 100% !important;
+    max-width: 100% !important;
+
+} */
+.cform{
+    padding-bottom: 20px;
+}
+
+.pan2{
+        margin-left:20%;
+        margin-top: 90px;
+        margin-bottom: 50px;
+        /* margin-top: 150px; */
+        
+
+    }
+    .pan{
+        flex: 0 0 80% !important;
+    max-width: 80% !important;
+    overflow: hidden !important;
+
+
+    }
+
+    /* .pop{
+         flex: 0 0 97% !important;
+    max-width: 97% !important;
+
+    } */
+     /* body.ii{
+        overflow-x: hidden !important;
+    }  */
+
+            .cinput{
+    margin-left: 400px;
+
+   
+
+   
+}
+
+
+.tdata{
+    
+     flex: 0 0 60% !important;
+    max-width: 60% !important;
+     margin-left: 320px; 
+   
+   
+
+    
+
+  } 
+  .lazy .col-lg-3{
+     flex: 0 0 60% !important;
+    max-width: 60% !important;
+
+  }
+  .ctext{
+    margin-left: 300px;
+  }
+
+   .col-lg-3.dbody{
+   
+   
+    
+    position: fixed;
+    overflow-y: auto !important;
+    height:100vh;
+    width: 25% !important;
+   
+  
+    z-index: 1; 
+   
+
+}
+ 
+  .info{
+     margin-left: 220px; 
+    width: 100%;
+    margin-top: 120px !important;
+     flex: 0 0 80% !important;
+    max-width: 80% !important;
+
+
+   }
+   .col-lg-7.tdata2{
+     margin-left: 225px; 
+    width: 100% ;
+    margin-top: 120px !important;
+   
+     flex: 0 0 80% !important;
+    max-width: 80% !important;
+
+   }
+   .cinput2{
+    margin-left: 350px;
+   }
+   .cinput3{
+    margin-left: 380px;
+
+   }
+.menu a{
+    margin-bottom: 50px;
+    display: inline-block;      /* proper inline handling */
+  width: 100%;                /* container ke hisaab se stretch ho */
+  /* overflow: hidden;            */
+    white-space: nowrap;
+    text-overflow: ellipsis; 
+}
+
+.menu2 a{
+   
+    display: inline-block;      
+  width: 100%;                
+
+    white-space: nowrap;
+    text-overflow: ellipsis; 
+}
+
+.studentwal h2, .studentwal h3, .studentwal h4{
+    font-size: 18px !important;
+    font-weight: bold;
+
+  }
+   .studentwal img{
+    margin-top: 6px !important;
+    width: 38%;
+    height: 78px;
+  }
+   .studentwal .col-lg-6{
+    font-size: 15px ;
+  }
+  .studentwal table{
+
+    width: 100% !important;
+    font-size: 14px !important;
+   
+    
+  }
+  .studentwal .col-lg-12{
+    font-size: 15px !important;
+  }
+  .studentwal{
+    background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),  url(../admin/images/wallpaper.png);
+    background-size: cover;
+
+    height: 800px;
+   
+  }
+  .print{
+     position: absolute;
+    
+    left: 0%;
+   
+    padding: 5px 20px !important;
+
+  }
+
+
+
+
+   
+ 
+ 
+
+   }
+
+
+
+      
+
+  
